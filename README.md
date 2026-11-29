@@ -13,7 +13,7 @@ Graduado em Sistemas de Informação, com mais de 10 anos de experiência em ate
 
 ## Projetos em destaque
 
-**Economizaê — app de gestão financeira pessoal**
+**Bolso — app de gestão financeira pessoal**
 Aplicação web para controle de receitas, despesas e metas, com banco de dados no Supabase e testes automatizados com Playwright. Desenvolvida com apoio do Google Antigravity.
 [Projeto online](https://personal-finance-app-jade-delta.vercel.app) · [Código](https://github.com/hangtime319/personal-finance-app)
 
